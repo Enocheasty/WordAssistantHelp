@@ -130,19 +130,17 @@ div{
 }
 
 table{
-    width: auto;
-    align-content:flex-end;
+    width: 100%;
     border: 2px solid #aaa1c7;
     border-collapse: separate;
-    display: flex;
     padding: 1px;
 }
 
 th, td{
-    border: 2px solid #ddd;
+    border: 1px solid #ddd;
     padding: 5px;
     text-align: justify;
-    line-height: 1.35;
+    line-height: 1.35; 
 }
 
 th{
@@ -155,8 +153,16 @@ td{
     margin: 1px;
 }
 
+.tableHead {
+    background-color: #F2FCFD;
+    color: black;
+    text-align: center;
+    font-size: 1.1em;
+    font-weight: 800;
+}
+
 th:first-child, td:first-child{
-    width: 85px;
+    width: auto;
     text-align: center;
 }
 
